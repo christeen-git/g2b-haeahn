@@ -147,3 +147,5 @@ def check_bids():
 
 if __name__ == "__main__":
     check_bids()
+
+#26.12.23
